@@ -1,0 +1,1 @@
+.custom-loader{-webkit-animation:loader 1s infinite;animation:loader 1s infinite;display:flex}#contraseña,#usuario{font-size:15px;color:#0000cd}#card{border-bottom-color:#00f}#login{border-left:30px solid #0d47a1}@-webkit-keyframes loader{0%{transform:rotate(0)}to{transform:rotate(1turn)}}@keyframes loader{0%{transform:rotate(0)}to{transform:rotate(1turn)}}
